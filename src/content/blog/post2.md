@@ -6,7 +6,7 @@ pubDate: "Aug 11 2023"
 heroImage: "/assets/rise.png"
 badge: "Conference paper"
 tags: ["Black Box", "Computer Vision", "Deep Learning", "Interpretability", "RISE"]
-authors: ["Oscar Agustín Stanchi", "Franco Ronchetti", "Facundo Quiroga"]
+authors: ["Oscar Agustín Stanchi", "Franco Ronchetti", "Facundo Manuel Quiroga"]
 ---
 
 ## Abstract

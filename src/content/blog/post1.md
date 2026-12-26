@@ -6,7 +6,7 @@ pubDate: "Jan 04 2023"
 heroImage: "/assets/AlphaPose.gif"
 badge: "Conference paper"
 tags: ["Computer Vision", "Dataset", "Deep Learning", "LSA-T", "Sign Language Translation"]
-authors: ["Pedro Dal Bianco", "Gastón Ríos", "Franco Ronchetti", "Facundo Quiroga", "Oscar Agustín Stanchi", "Waldo Hasperué", "Alejandro Rosete"]
+authors: ["Pedro Alejandro Dal Bianco", "Gastón Gustavo Ríos", "Franco Ronchetti", "Facundo Manuel Quiroga", "Oscar Agustín Stanchi", "Waldo Hasperué", "Alejandro Rosete"]
 ---
 
 ## Abstract
@@ -15,6 +15,8 @@ Sign language translation (SLT) is an active field of study that encompasses hum
 
 <div class="mt-8">
     <a class="btn" href="https://arxiv.org/abs/2211.15481" target="_blank"> Full paper</a>
+    <span style="margin:10px"></span>
+    <a class="btn" href="https://midusi.github.io/LSA-T/" target="_blank"> Project page</a>
     <span style="margin:10px"></span>
     <a class="btn" href="https://github.com/midusi/LSA-T" target="_blank"> Code on GitHub</a>
 </div>

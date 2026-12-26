@@ -6,7 +6,7 @@ pubDate: "Oct 7 2023"
 heroImage: "/assets/handshape.png"
 badge: "Journal paper"
 tags: ["Handshape Recognition", "Unbalanced Data", "Limited Data", "Sign Language", "Generative Adversarial Networks"]
-authors: ["Gaston Gustavo Rios", "Pedro Dal Bianco", "Franco Ronchetti", "Facundo Quiroga", "Oscar Agustín Stanchi", "Santiago Ponte Ahón", "Waldo Hasperué"]
+authors: ["Gastón Gustavo Ríos", "Pedro Alejandro Dal Bianco", "Franco Ronchetti", "Facundo Manuel Quiroga", "Oscar Agustín Stanchi", "Santiago Andrés Ponte Ahón", "Waldo Hasperué"]
 ---
 
 ## Abstract

@@ -6,7 +6,7 @@ pubDate: "Oct 7 2024" #11
 heroImage: "/assets/cbrise.png"
 badge: "Conference paper"
 tags: ["Black Box", "Blurred Masks", "Computer Vision", "Convergence Detection", "Deep Learning", "Interpretability", "RISE"]
-authors: ["Oscar Agustín Stanchi", "Franco Ronchetti", "Pedro Dal Bianco", "Gastón Rios", "Santiago Ponte Ahon", "Waldo Hasperué", "Facundo Quiroga"]
+authors: ["Oscar Agustín Stanchi", "Franco Ronchetti", "Pedro Alejandro Dal Bianco", "Gastón Gustavo Ríos", "Santiago Andrés Ponte Ahón", "Waldo Hasperué", "Facundo Manuel Quiroga"]
 ---
 
 ## Abstract

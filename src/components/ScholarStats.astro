@@ -1,0 +1,31 @@
+---
+// Shows citations, h-index and i10-index, read from /scholar.json in the browser.
+const jsonUrl = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/scholar.json`;
+---
+
+<a
+  class="scholar text-sm opacity-60 hover:opacity-100"
+  data-src={jsonUrl}
+  href="https://scholar.google.com/citations?user=2xtmWagAAAAJ&hl=en"
+  target="_blank"
+>
+  <span data-k="citations">–</span> citations · h-index <span data-k="hIndex">–</span> · i10-index <span data-k="i10">–</span>
+</a>
+
+<script>
+  const box = document.querySelector<HTMLElement>(".scholar");
+  if (box?.dataset.src) {
+    fetch(box.dataset.src, { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((d) => {
+        box.querySelectorAll<HTMLElement>("[data-k]").forEach((el) => {
+          const v = d[el.dataset.k ?? ""];
+          if (v != null) el.textContent = String(v);
+        });
+        if (d.updated) box.title = `Google Scholar, updated ${new Date(d.updated).toLocaleDateString("en-GB")}`;
+      })
+      .catch(() => {
+        // Without the JSON the dashes stay and the page still works.
+      });
+  }
+</script>

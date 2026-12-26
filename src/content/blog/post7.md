@@ -6,7 +6,7 @@ pubDate: "Oct 15 2025"
 heroImage: "/assets/aidebaters.png"
 badge: "Conference paper"
 tags: ["AI Debate", "Scalable Oversight", "Persuasiveness", "AI Safety", "Large Language Models", "Alignment"]
-authors: ["María Victoria Carro", "Denise Alejandra Mester", "Facundo Nieto", "Oscar Agustín Stanchi", "Guido Ernesto Bergman", "Mario Leiva", "Luca Nicolás Forziati Gangi", "Eitan Sprejer", "Francisca Gauna Selasco", "Juan Gustavo Corvalan", "Maria Vanina Martinez", "Gerardo Simari"]
+authors: ["María Victoria Carro", "Denise Alejandra Mester", "Facundo Nieto", "Oscar Agustín Stanchi", "Guido Ernesto Bergman", "Mario Alejandro Leiva", "Luca Nicolás Forziati Gangi", "Eitan Sprejer", "Francisca Gauna Selasco", "Juan Gustavo Corvalán", "María Vanina Martínez", "Gerardo Simari"]
 # award: ""
 award_name: "Poster @ NeurIPS 2025"
 ---
@@ -27,6 +27,6 @@ The core premise of AI debate as a scalable oversight technique is that it is ha
 @inproceedings{carro2025ai,
   title={AI Debaters are More Persuasive when Arguing in Alignment with Their Own Beliefs},
   author={Carro, Mar{\'\i}a Victoria and Mester, Denise Alejandra and Nieto, Facundo and Stanchi, Oscar Agust{\'\i}n and Bergman, Guido Ernesto and Leiva, Mario Alejandro and Sprejer, Eitan and Gangi, Luca Nicol{\'a}s Forziati and Selasco, Francisca Gauna and Corval{\'a}n, Juan Gustavo and others},
-  booktitle={First Workshop on Multi-Turn Interactions in Large Language Models @ NeurIPS 2025},
+  booktitle={Multi-Turn Interactions in Large Language Models @ NeurIPS 2025},
   year={2025}
 }

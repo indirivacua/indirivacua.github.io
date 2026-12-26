@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import HorizontalCard from "../components/HorizontalCard.astro";
+import ScholarStats from "../components/ScholarStats.astro";
 import { getCollection } from "astro:content";
 
 const posts = (await getCollection("blog")).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
@@ -15,12 +16,12 @@ const last_posts = posts.slice(0, 3);
     <div class="text-3xl py-3 font-bold">Computer Engineer and PhD Candidate</div>
     <div class="py-2">
       <text class="text-lg">
-        I'm currently pursuing a PhD in Computer Science with a focus on <b>Interpretability</b> of DNNs, under joint supervision between <a href="https://www.urv.cat/" class="text-blue-500 underline hover:text-blue-700">Universitat Rovira i Virgili</a> and <a href="https://unlp.edu.ar/" class="text-blue-500 underline hover:text-blue-700">Universidad Nacional de La Plata</a>, with a scholarship from CONICET. I primarily work with PyTorch and Captum.
+        I'm currently pursuing a PhD in Computer Science with a focus on <b>Interpretability</b> of DNNs, under joint supervision between <a href="https://www.urv.cat/" class="text-blue-500 underline hover:text-blue-700">Universitat Rovira i Virgili</a> and <a href="https://unlp.edu.ar/" class="text-blue-500 underline hover:text-blue-700">Universidad Nacional de La Plata</a>, with a scholarship from CONICET. I'm a Research Manager at <a href="https://scholarship.aisafety.ar/en/" class="text-blue-500 underline hover:text-blue-700">AISAR</a> (AI Safety Argentina).
       </text>
     </div>
     <div class="py-2">
       <text class="text-lg">
-        I teach Software Engineering I and II at the <a href="https://www.info.unlp.edu.ar/" class="text-blue-500 underline hover:text-blue-700">Facultad de Informática (UNLP)</a>. I also cover topics in Deep Learning, emphasizing its ethical and social implications in the Master's program in Data Mining & Knowledge Discovery, which is offered at the <a href="https://datamining.dc.uba.ar/datamining/" class="text-blue-500 underline hover:text-blue-700">Universidad de Buenos Aires (UBA)</a>.
+        I teach Data Mining and Parallel Programming at the <a href="https://www.info.unlp.edu.ar/" class="text-blue-500 underline hover:text-blue-700">Facultad de Informática (UNLP)</a>. I also cover topics in Deep Learning, emphasizing its ethical and social implications in the Master's program in Data Mining & Knowledge Discovery, which is offered at the <a href="https://datamining.dc.uba.ar/datamining/" class="text-blue-500 underline hover:text-blue-700">Universidad de Buenos Aires (UBA)</a>.
       </text>
     </div>
     <!-- <div class="py-2">
@@ -71,7 +72,8 @@ const last_posts = posts.slice(0, 3);
   /> -->
 
   <div>
-    <div class="text-3xl w-full font-bold mb-5 mt-10">Latest Publications</div>
+    <div class="text-3xl w-full font-bold mt-10">Latest Publications</div>
+    <div class="mb-5"><ScholarStats /></div>
   </div>
 
   {

@@ -22,7 +22,7 @@ import { Image } from "astro:assets";
       {badge && <div class="badge badge-secondary my-1">{badge}</div>}
       {(award_name || award) && (
         <div class="award-badge inline-block relative">
-          {award_name && <div class="badge badge-warning mx-2">{award_name}</div>}
+          {award_name && <div class={`badge ${award_name.startsWith("with ") ? "badge-info" : "badge-warning"} mx-2`}>{award_name}</div>}
           {award && (
             <div class="award-tooltip border border-warning rounded bg-white text-center top-100 mt-1 p-1 absolute">
               <div class="award-tooltip-arrow text-warning absolute"></div>
@@ -71,7 +71,7 @@ import { Image } from "astro:assets";
     display: block;
   }
   .award-tooltip-arrow {
-    bottom: 48px;
+    bottom: 100%;
     left: 50%;
     transform: translateX(-50%);
     border-width: 8px;
